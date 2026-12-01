@@ -1,7 +1,5 @@
 # DreamEstate AI — Copper & Ivory Edition
 
-> Repository upload is in progress. Currently only documentation is committed; the complete React/FastAPI source and local images must be uploaded from the Copper & Ivory project archive before deployment.
-
 An animated React/JavaScript real-estate MVP reimplemented from the approved Copper & Ivory preview. All 32 properties are fictional concepts; photographs are reused concept artwork from the approved generated design. The image tour is not a real panoramic scan. Appointments are simulations only.
 
 ## Run locally (Windows / VS Code)
@@ -60,11 +58,11 @@ Without API credentials, the backend uses deterministic matching and displays `o
 - MongoDB and Gemini live connections are not tested. API falls back to an in-memory store only when MongoDB URI is absent.
 - This is an MVP, not the complete requested production platform. Uses extracted custom CSS design tokens, not Tailwind/shadcn. GSAP, Lenis, Framer Motion and lazy React Three Fiber are wired into the React source. Some advanced animations and full route transitions are still pending.
 - No refresh tokens, server-side chat history, user-specific recent views, full account isolation for local wishlist, admin UI, property editing/uploads, guided AI questionnaire, full accessibility audit, rate limiting or production security hardening. Do not use real customer details. No actual deployment performed.
-- The approved reference HTML in `reference/` is included only as a design reference; the application is implemented in React JSX, not embedded HTML. `docs/original-spec.md` preserves the supplied request, which ended during the database collection list.
+- The approved HTML preview is not included in this source-only GitHub upload; the application is implemented in React JSX, not embedded HTML. `docs/original-spec.md` preserves the supplied request, which ended during the database collection list.
 
 ## Copper & Ivory visual update
 
 - Replaced all existing local `concept-0.jpg` through `concept-9.jpg` and `hero.jpg` assets with the approved demo imagery; no external image URL is needed. Images are illustrative and shared across fictional listings, not actual property photos. Some are 575–764 pixels wide; fullscreen enlargement may still soften them.
 - Preserved data IDs, image paths, backend and existing React interactions. The tour now shows living room, skyline lounge, garden terrace and pool deck.
 - Rethemed UI and 3D concept model. Reduced excessive photo zoom; motion effects remain.
-- Latest design reference: `reference/DreamEstate-AI-Copper-Ivory-Demo.html`. Original specification and earlier reference retained for history.
+- The Copper & Ivory HTML design preview is retained separately from this repository.
